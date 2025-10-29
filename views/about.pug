@@ -1,0 +1,42 @@
+extends base.pug
+
+block style
+  style
+    include ../static/style.css
+    include ../static/styleabout.css
+    
+
+block scripts
+  script(src='/static/index.js')
+
+block content
+  #about-section
+    .about-container
+      .about-text
+        h1 About Gaming World
+        p Welcome to <b>Gaming World</b> — your ultimate destination for everything gaming! From the latest news and reviews to esports updates and gaming tutorials, we bring the virtual world to your fingertips.
+        p Founded by passionate gamers, our mission is to connect players across the globe and build a thriving community for all things gaming.
+        ul
+          li 🎮 Stay updated with trending games
+          li 🕹️ Learn tips & tricks from pros
+          li 🌍 Connect with gamers worldwide
+          li 🏆 Compete, share & level up together
+        p Join us on this exciting journey — where gaming is not just a hobby, but a lifestyle!
+      .about-image
+        img(src="/static/img/setup.png", alt="Gaming Setup")
+
+  #team-section
+    h2 Meet Our Team
+    .team-container
+      .team-member
+        img(src="/static/img/about1.png", alt="Team Member 1")
+        h3 Muhammad Yousaf  "Uk"
+        p Founder / Game Reviewer
+      .team-member
+        img(src="/static/img/about2.png", alt="Team Member 2")
+        h3  Amanullah "Aman"
+        p Content Creator / Streamer
+      .team-member
+        img(src="/static/img/about3.png", alt="Team Member 3")
+        h3 Basharat Ali "Bushu" 
+        p Esports Analyst

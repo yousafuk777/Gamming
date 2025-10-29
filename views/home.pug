@@ -1,0 +1,45 @@
+extends base.pug
+
+block style
+  style
+    include ../static/style.css
+
+block scripts
+  script(src='/static/index.js')
+
+block content
+  section#introsection
+    div.small Welcome to Gaming World 
+
+  section#missionsection
+    h2 Our Mission
+    .card-container
+      .card
+        h3 This is para 1
+        .card-box
+          .card-img
+            img(src='/static/img/pic2.PNG', alt='Game Image 1')
+          .card-content
+            p This is my fav Game
+      .card
+        h3 This is para 2
+        .card-box
+          .card-img
+            img(src='/static/img/pic3.PNG', alt='Game Image 2')
+          .card-content
+            p This is my fav Game
+      .card
+        h3 This is para 3
+        .card-box
+          .card-img
+            img(src='/static/img/pic4.PNG', alt='Game Image 3')
+          .card-content
+            p This is my fav Game
+
+  section#sponcersSection
+    h2 Our Sponcers
+    div#sponcers
+      img(src='/static/img/s logo1.png', alt='Sponcer Image', class='spImage')
+      img(src='/static/img/s logo2.png', alt='Sponcer Image', class='spImage')
+      img(src='/static/img/s logo3.png', alt='Sponcer Image', class='spImage')
+      img(src='/static/img/s logo4.png', alt='Sponcer Image', class='spImage')

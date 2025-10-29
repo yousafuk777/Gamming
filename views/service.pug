@@ -1,0 +1,39 @@
+extends base.pug
+
+block style
+  style
+    include ../static/style.css
+    include ../static/styleservice.css
+
+block scripts
+  script(src='/static/index.js')
+
+block content
+  #services-section
+    h1 Our Services
+    p.subtext Explore the wide range of gaming experiences and services we offer to gamers worldwide.
+
+    .service-container
+      .service-card
+        img(src="/static/img/service1.png", alt="Game Reviews")
+        h3 Pubg
+        p Get in-depth, honest reviews for the latest games from experts and real players.
+        a.btn(href="#") Learn More
+      
+      .service-card
+        img(src="/static/img/service2.png", alt="Esports Events")
+        h3 FreeFire
+        p Join exciting online and offline esports tournaments and showcase your skills.
+        a.btn(href="#") Learn More
+
+      .service-card
+        img(src="/static/img/service3.png", alt="Game Tutorials")
+        h3 GTA Vice City
+        p Watch tutorials and guides to improve your gameplay and master new strategies.
+        a.btn(href="#") Learn More
+
+      .service-card
+        img(src="/static/img/service4.png", alt="Community")
+        h3 Football
+        p Connect with gamers around the world, share content, and grow your gaming network.
+        a.btn(href="#") Learn More

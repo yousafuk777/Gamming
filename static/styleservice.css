@@ -1,0 +1,121 @@
+/* =========================================================
+   🎮 SERVICES PAGE STYLING
+========================================================= */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #12121f, #1f1f3a);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== SERVICES SECTION ===== */
+#services-section {
+  text-align: center;
+  padding: 100px 10%;
+  background: linear-gradient(145deg, #0d0d1a, #1e1e33);
+}
+
+#services-section h1 {
+  font-size: 2.8rem;
+  color: #00ffcc;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+#services-section .subtext {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 50px;
+}
+
+/* ===== SERVICE CARDS ===== */
+.service-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.service-card {
+  background: #1e1e2f;
+  border-radius: 15px;
+  padding: 25px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 255, 204, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 255, 204, 0.25);
+  border: 1px solid #00ffcc;
+}
+
+.service-card img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: #0d0d1a;
+  padding: 10px;
+  border: 2px solid #00ffcc;
+  transition: transform 0.3s;
+}
+
+.service-card:hover img {
+  transform: scale(1.1);
+}
+
+.service-card h3 {
+  color: #00ffcc;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.service-card p {
+  color: #bbb;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* ===== BUTTON STYLE ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  color: #000;
+  background: #00ffcc;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #00ccaa;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.6);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  #services-section {
+    padding: 80px 5%;
+  }
+
+  .service-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    width: 90%;
+    max-width: 350px;
+  }
+}

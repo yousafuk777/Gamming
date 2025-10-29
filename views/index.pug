@@ -1,0 +1,58 @@
+doctype html
+html
+  head
+    title World Gamming
+    style 
+      include ../static/style.css
+    
+  body
+    nav#navbar
+        ul  
+            div#logo
+               img(src='/static/img/logo.png')
+               | GW
+            li #[a(href ='/') Home]
+            li #[a(href ='/') About] 
+            li #[a(href ='/') Services]
+            li #[a(href ='/') Contact Us]
+    section#introsection 
+         div.small Welcome to Gaming World 
+
+section#missionsection 
+    h2 Our Mission
+    .card-container
+        div.card 
+            h3 This is para 1
+            div.card-box
+                div.card.img
+                    img(src='/static/img/pic2.PNG')
+                div.card-content
+                    p This is my fav Game
+        div.card 
+            h3 This is para 2
+            div.card-box
+                div.card.img
+                    img(src='/static/img/pic3.PNG')
+                div.card-content
+                    p This is my fav Game
+        div.card 
+            h3 This is para 3
+            div.card-box
+                div.card.img
+                    img(src='/static/img/pic4.PNG')
+                div.card-content
+                    p This is my fav Game
+
+
+section#sponcersSection 
+    h2 our sponcers
+    div#sponcers
+        img(src="/static/img/s logo1.png", alt="Sponcer Image", class='spImage')
+        img(src="/static/img/s logo2.png", alt="Sponcer Image", class='spImage')
+        img(src="/static/img/s logo3.png", alt="Sponcer Image", class='spImage')
+        img(src="/static/img/s logo4.png", alt="Sponcer Image", class='spImage')
+
+footer#footer 
+    | copyright © 2025 GammingWorld.com | All rights reserved 
+    script 
+      include ../static/index.js
